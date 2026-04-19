@@ -1,0 +1,40 @@
+<view class="container">
+  <view class="header">
+    <text class="title">错题帮</text>
+    <text class="subtitle">拍照上传 · AI擦除 · 批量组卷</text>
+  </view>
+
+  <view class="main-actions">
+    <view class="action-card camera" bindtap="onCamera">
+      <text class="action-icon">📷</text>
+      <text class="action-text">拍照上传</text>
+      <text class="action-desc">拍摄错题自动处理</text>
+    </view>
+
+    <view class="action-card album" bindtap="onAlbum">
+      <text class="action-icon">🖼️</text>
+      <text class="action-text">相册选择</text>
+      <text class="action-desc">从相册选择图片</text>
+    </view>
+  </view>
+
+  <view class="tips">
+    <text class="tips-title">使用步骤</text>
+    <view class="tips-item">
+      <text>1. 拍照或从相册选择错题图片</text>
+    </view>
+    <view class="tips-item">
+      <text>2. AI自动擦除手写答案和红笔批改</text>
+    </view>
+    <view class="tips-item">
+      <text>3. 在错题列表中选择题目组卷</text>
+    </view>
+    <view class="tips-item">
+      <text>4. 导出Word/PDF让孩子重新练习</text>
+    </view>
+  </view>
+
+  <view class="footer">
+    <text>如有疑问请联系客服</text>
+  </view>
+</view>

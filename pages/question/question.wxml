@@ -1,0 +1,46 @@
+<view class="container">
+  <!-- 操作栏 -->
+  <view class="action-bar">
+    <view class="select-info">
+      <text wx:if="{{selectedIds.length > 0}}">已选 {{selectedIds.length}} 道</text>
+      <text wx:else>点击选择</text>
+    </view>
+    <view class="action-btns">
+      <button wx:if="{{selectedIds.length > 0}}" class="btn-text" bindtap="onSelectAll">取消全选</button>
+      <button wx:else class="btn-text" bindtap="onSelectAll">全选</button>
+      <button class="btn-text" bindtap="onDeleteSelected" wx:if="{{selectedIds.length > 0}}">删除</button>
+    </view>
+  </view>
+
+  <!-- 错题列表 -->
+  <view class="question-list">
+    <view
+      wx:for="{{questions}}"
+      wx:key="id"
+      class="question-item {{selectedIds.indexOf(item.id) > -1 ? 'selected' : ''}}"
+      bindtap="onSelect"
+      data-id="{{item.id}}"
+    >
+      <view class="checkbox">
+        <view wx:if="{{selectedIds.indexOf(item.id) > -1}}" class="checked">✓</view>
+      </view>
+      <image class="question-image" src="{{item.imageUrl}}" mode="aspectFill" />
+      <view class="question-info">
+        <text class="subject">{{item.subject}}</text>
+        <text class="status status-{{item.status}}">{{item.status}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 加载中 -->
+  <view wx:if="{{loading}}" class="loading">加载中...</view>
+  <view wx:if="{{!hasMore && questions.length > 0}}" class="loading">没有更多了</view>
+  <view wx:if="{{questions.length === 0 && !loading}}" class="empty">暂无错题</view>
+
+  <!-- 底部导出按钮 -->
+  <view class="bottom-bar" wx:if="{{selectedIds.length > 0}}">
+    <button class="export-btn" bindtap="onExportSelected">
+      导出选中 ({{selectedIds.length}})
+    </button>
+  </view>
+</view>

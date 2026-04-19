@@ -1,0 +1,98 @@
+.container {
+  padding: 40rpx;
+  background: linear-gradient(180deg, #4a90e2 0%, #6ba3e9 100%);
+  min-height: 100vh;
+}
+
+.header {
+  text-align: center;
+  padding: 60rpx 0;
+}
+
+.title {
+  font-size: 56rpx;
+  font-weight: bold;
+  color: #fff;
+  display: block;
+}
+
+.subtitle {
+  font-size: 26rpx;
+  color: rgba(255,255,255,0.8);
+  margin-top: 15rpx;
+  display: block;
+}
+
+.main-actions {
+  display: flex;
+  gap: 30rpx;
+  margin-top: 60rpx;
+}
+
+.action-card {
+  flex: 1;
+  background: #fff;
+  border-radius: 20rpx;
+  padding: 50rpx 30rpx;
+  text-align: center;
+  box-shadow: 0 10rpx 30rpx rgba(0,0,0,0.1);
+}
+
+.action-icon {
+  font-size: 80rpx;
+  display: block;
+}
+
+.action-text {
+  font-size: 32rpx;
+  color: #333;
+  font-weight: bold;
+  margin-top: 20rpx;
+  display: block;
+}
+
+.action-desc {
+  font-size: 22rpx;
+  color: #999;
+  margin-top: 10rpx;
+  display: block;
+}
+
+.tips {
+  margin-top: 80rpx;
+  background: rgba(255,255,255,0.15);
+  border-radius: 16rpx;
+  padding: 30rpx;
+}
+
+.tips-title {
+  font-size: 28rpx;
+  color: #fff;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+  display: block;
+}
+
+.tips-item {
+  padding: 15rpx 0;
+  border-bottom: 1rpx solid rgba(255,255,255,0.1);
+}
+
+.tips-item:last-child {
+  border-bottom: none;
+}
+
+.tips-item text {
+  font-size: 26rpx;
+  color: rgba(255,255,255,0.9);
+}
+
+.footer {
+  text-align: center;
+  margin-top: 60rpx;
+}
+
+.footer text {
+  font-size: 24rpx;
+  color: rgba(255,255,255,0.6);
+}

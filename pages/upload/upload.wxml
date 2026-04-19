@@ -1,0 +1,43 @@
+<view class="container">
+  <!-- 顶部导航 -->
+  <view class="nav-bar">
+    <text class="nav-title">上传错题</text>
+    <text class="nav-back" bindtap="goHome">返回首页</text>
+  </view>
+
+  <!-- 上传区域 -->
+  <view class="section">
+    <view class="image-box" bindtap="chooseImage">
+      <image wx:if="{{originalImage}}" src="{{originalImage}}" mode="aspectFit" />
+      <view wx:else class="placeholder">
+        <text class="plus">+</text>
+        <text>点击拍照或选择图片</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 处理中 -->
+  <view wx:if="{{processing}}" class="processing">
+    <text>处理中，请稍候...</text>
+    <view class="loading"></view>
+  </view>
+
+  <!-- 处理完成 -->
+  <view wx:if="{{processed && !processing}}" class="section result">
+    <text class="section-title">已添加</text>
+    <view class="image-box result-img">
+      <image src="{{erasedImage}}" mode="aspectFit" />
+    </view>
+    <view class="btn-group">
+      <button class="btn" bindtap="continueAdd">继续添加</button>
+      <button class="btn btn-primary" bindtap="goToList">去选择题目</button>
+    </view>
+  </view>
+
+  <!-- 底部操作 -->
+  <view wx:if="{{!processing && !processed}}" class="actions">
+    <button class="btn-primary" bindtap="chooseImage">
+      {{originalImage ? '重新选择' : '选择图片'}}
+    </button>
+  </view>
+</view>
